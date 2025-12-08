@@ -38,4 +38,40 @@
 }
 
 @media screen and (min-width: 992px) {
+  /************* RECIPE *************/
+
+  /* Recipe header */
+  h2 {
+    font-size: 24pt;
+  }
+
+  /* Recipe Section */
+  .quick-notes ul {
+    display: block;
+  }
+
+  /* Recipe Card */
+  .recipe-card {
+    display: flex;
+  }
+
+  .recipe-video {
+    width: 100%;
+  }
+
+  /*  SOCIAL NETWORKS */
+  .social-networks .label {
+    display: inline-block;
+  }
+
+  /* FOOTER */
+  footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  address {
+    text-align: left;
+  }
 }
