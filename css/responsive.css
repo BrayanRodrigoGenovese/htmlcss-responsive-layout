@@ -1,7 +1,20 @@
 /* Soluzione qui */
+
+/* Large Mobile Mode*/
 @media screen and (min-width: 576px) {
+  /* PRESENTATION */
+  .presentation img {
+    float: left;
+    margin-right: 10pt;
+  }
+
+  /*  SOCIAL NETWORKS */
+  .social-networks button {
+    flex-grow: 1;
+  }
 }
 
+/* Tablet Mode */
 @media screen and (min-width: 768px) {
   /*  HEADER  */
   #topbar {
@@ -37,6 +50,7 @@
   }
 }
 
+/* Desktop Mode */
 @media screen and (min-width: 992px) {
   /************* RECIPE *************/
 
