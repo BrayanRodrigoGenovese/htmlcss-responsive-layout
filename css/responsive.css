@@ -3,6 +3,38 @@
 }
 
 @media screen and (min-width: 768px) {
+  /*  HEADER  */
+  #topbar {
+    justify-content: left;
+  }
+
+  /* MAIN */
+  main {
+    padding: 50px;
+  }
+
+  /* ADS */
+  .ads {
+    display: block;
+  }
+
+  /************* RECIPE *************/
+
+  /* Recipe header */
+  h2 {
+    font-size: 24pt;
+  }
+
+  .recipe-origin {
+    display: inline-block;
+  }
+
+  /* Quick Notes */
+  .quick-notes ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2);
+  }
 }
 
 @media screen and (min-width: 992px) {
